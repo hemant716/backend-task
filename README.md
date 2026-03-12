@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Backend Intern Task – Project Management API
 
 ## Overview
@@ -117,3 +118,6 @@ Authorization: Bearer <token>
 ## Author
 Backend Intern Task  
 Developer: Hemant vaidya
+=======
+# backend-task
+>>>>>>> 5a1d4331cb2e1cfdc61144da1e77d1175bbe06c9
